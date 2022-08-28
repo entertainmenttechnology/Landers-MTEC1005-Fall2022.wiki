@@ -14,44 +14,44 @@ Emerging Media Technologies (MTEC) | Department of Entertainment Technology | Ne
 This one-credit course introduces students to the field of Physical Computing while building foundational skills for courses in the Physical Computing concentration. We will focus on electronics and circuit fundamentals, analog vs digital voltage control, prototyping techniques, and a basic introduction to the Arduino microcontroller.  
 ## COURSE GOALS
 To give students an introduction to:  
-•	The physical computing prototyping process.  
-•	Basic electronics principles.  
-•	Building circuits and programming with the Arduino microcontroller platform.  
-•	Working with sensors, actuators, and control interfaces.  
-•	Breaking down a prototyping process into manageable goals and tasks.  
+* 	The physical computing prototyping process.  
+* 	Basic electronics principles.  
+* 	Building circuits and programming with the Arduino microcontroller platform.  
+* 	Working with sensors, actuators, and control interfaces.  
+* 	Breaking down a prototyping process into manageable goals and tasks.  
 ## LEARNING OUTCOMES
 By the ends of the course students will be able to:  
-•	Create basic electronic circuits and identify components.  
-•	Program the Arduino microcontroller to sense and respond to the physical environment.  
-•	Work with digital and analog inputs and outputs, sensors and actuators.  
-•	Design and complete a prototype of an interactive physical computing interface.  
+*	Create basic electronic circuits and identify components.  
+*	Program the Arduino microcontroller to sense and respond to the physical environment.  
+*	Work with digital and analog inputs and outputs, sensors and actuators.  
+*	Design and complete a prototype of an interactive physical computing interface.  
 ## COURSE MATERIALS
-•	[GitHub](https://github.com/entertainmenttechnology/Landers-MTEC1005-Fall2022).  
-•	[Slack](https://mtec1005-fall2022.slack.com/).  
-•	A sketchbook or notebook.  
-•	External storage device, or cloud-based storage, for storing and backing up your work.  
-•	Your Arduino kit, by week 3 of this course. See wiki for required components.  
+*	[GitHub](https://github.com/entertainmenttechnology/Landers-MTEC1005-Fall2022).  
+*	[Slack](https://mtec1005-fall2022.slack.com/).  
+*	A sketchbook or notebook.  
+*	External storage device, or cloud-based storage, for storing and backing up your work.  
+*	Your Arduino kit, by week 3 of this course. See wiki for required components.  
 ## EXPECTATIONS
 By signing up for this class, you are making a commitment to fully participate, support your classmates as best you can, and do your part in creating a positive working environment. For our course to run smoothly, everyone must:  
-•	Check Slack regularly for group and private messages.  
-•	Check class GitHub regularly for posted tasks and assignments.  
-•	Back up work regularly.  
-•	Arrive on time, ready to participate and contribute.  
-•	Reach out to students and your instructor with questions.  
-•	Support your fellow students, and be willing to ask for support.  
-•	Push creatively and technically. Stay open and curious.  
+*	Check Slack regularly for group and private messages.  
+*	Check class GitHub regularly for posted tasks and assignments.  
+*	Back up work regularly.  
+*	Arrive on time, ready to participate and contribute.  
+*	Reach out to students and your instructor with questions.  
+*	Support your fellow students, and be willing to ask for support.  
+*	Push creatively and technically. Stay open and curious.  
 ## COMMUNICATION
-•	To contact your instructor with a brief, private question or message, send a DM (Direct Message) through Slack. (This is preferred over email.)  
-•	If you have a question that may be relevant to the group, post in the #general channel on Slack for all to see and comment on.  
-•	Use Slack for easy communications with your classmates as well—you can DM individuals or selected groups.  
-•	To discuss a longer matter with your instructor, DM to set up an appointment for office hours.  
-•	If you have a tech support question, post in the #techsupport channel or DM our CLT for assistance.  
+*	To contact your instructor with a brief, private question or message, send a DM (Direct Message) through Slack. (This is preferred over email.)  
+*	If you have a question that may be relevant to the group, post in the #general channel on Slack for all to see and comment on.  
+*	Use Slack for easy communications with your classmates as well—you can DM individuals or selected groups.  
+*	To discuss a longer matter with your instructor, DM to set up an appointment for office hours.  
+*	If you have a tech support question, post in the #techsupport channel or DM our CLT for assistance.  
  
 ## PARTICIPATION POLICY (The Rules + Regulations for Keeping the Ship Sailing)
-•	As our work is interdependent, it is critical for everyone to be fully present, participating, and engaging in the course.  
-•	If absent from class, this will impact other students and lab activities. If you will be late or absent, DM your instructor via Slack ASAP.  
-•	Absences may be excused in the following cases: illness, religious observance with advanced notice, and on a case-by-case basis for other critical events and extenuating circumstances.  
-•	In the case of an absence, check GitHub and contact a classmate to catch up on what you missed. Contact the instructor if you have additional questions.  
+*	As our work is interdependent, it is critical for everyone to be fully present, participating, and engaging in the course.  
+*	If absent from class, this will impact other students and lab activities. If you will be late or absent, DM your instructor via Slack ASAP.  
+*	Absences may be excused in the following cases: illness, religious observance with advanced notice, and on a case-by-case basis for other critical events and extenuating circumstances.  
+*	In the case of an absence, check GitHub and contact a classmate to catch up on what you missed. Contact the instructor if you have additional questions.  
 ## GRADING
 ### COURSE GRADING
 Participation: 20%  
@@ -78,49 +78,49 @@ The [Counseling Services Center](http://www.citytech.cuny.edu/counseling/) suppo
 # COURSE SCHEDULE / CALENDAR
 The schedule and content are subject to change as needed.
 ## SESSION 1: W 08/31: WHAT IS PHYSICAL COMPUTING?
-•	Introductions
-•	Syllabus Reviews
-•	Discussing Physical Computing
-•	In-class activity
+*	Introductions  
+*	Syllabus Reviews  
+*	Discussing Physical Computing  
+*	In-class activity  
 **BE SURE TO PURCHASE YOUR ELECTRONICS KIT **
 ## SESSION 2: W 09/07: ELECTRONICS PRIMER PART 1
-•	Electricity and AC/DC
-•	Breaking down a simple circuit
-•	Working with batteries, LEDs, resistors and wires
-•	Polarity
-•	Circuit schematics
-•	Voltage, current, resistance, and Ohm's Law
+*	Electricity and AC/DC  
+*	Breaking down a simple circuit  
+*	Working with batteries, LEDs, resistors and wires
+*	Polarity
+*	Circuit schematics
+*	Voltage, current, resistance, and Ohm's Law
 ## SESSION 3: W 09/14: MAKING LIGHT WITH PHYSICAL COMPUTING
-•	Overview of Arduino microcontroller and software IDE
-•	Overview of the interactive system: sensors, actuators, voltage control
-•	Inputs/outputs, analog vs digital pins
-•	Working with a solderless breadboard
-•	Building a circuit, making an LED blink
-•	Programming with Arduino: syntax, variables, control structure, operators
+*	Overview of Arduino microcontroller and software IDE
+*	Overview of the interactive system: sensors, actuators, voltage control
+*	Inputs/outputs, analog vs digital pins
+*	Working with a solderless breadboard
+*	Building a circuit, making an LED blink
+*	Programming with Arduino: syntax, variables, control structure, operators
 ## SESSION 4: W 09/21: SENSITIVE INPUT -- DIGITAL SENSORS
-•	Working with switches: pushbuttons and digital input
-•	Pull-down resistors
-•	State changes
+*	Working with switches: pushbuttons and digital input
+*	Pull-down resistors
+*	State changes
 ## SESSION 5: W 09/28: MAKING MORE LIGHT
-•	Addressable LEDs: control, pattern, timing
-•	Beyond binary: light with PWM
+*	Addressable LEDs: control, pattern, timing  
+*	Beyond binary: light with PWM  
 ## W 10/05 – NO CLASS SCHEDULED
 ## SESSION 6: W 10/12: SENSITIVE INPUT -- ANALOG SENSORS
-•	In-depth look at resistors
-•	Working with analog input: potentiometers and LDRs
-•	Reading serial data
+*	In-depth look at resistors
+*	Working with analog input: potentiometers and LDRs
+*	Reading serial data
 ## SESSION 7: W 10/19: MAKING NOISE -- ANALOG OUTPUT WITH PIEZO
-•	PWM revisited for frequency modulation
+*	PWM revisited for frequency modulation
 ## SESSION 8: W 10/26: MAKING MOVEMENT PART 1
-•	Working with servos
-•	Working with Arduino libraries
+*	Working with servos
+*	Working with Arduino libraries
 ## SESSION 9: W 11/02: MAKING MOVEMENT PART 2
-•	Working with servos continued
-•	Special topics by request
+*	Working with servos continued
+*	Special topics by request
 ## SESSION 10: W 11/09: ELECTRONICS PRIMER PART 2
-•	Using a multimeter
-•	Revisiting Ohm's Law
-•	Circuits in series and parallel
+*	Using a multimeter
+*	Revisiting Ohm's Law
+*	Circuits in series and parallel
 ## SESSION 11: W 11/16: WORK ON FINAL PROJECTS: Brainstorming + Ideation
 ## SESSION 12: W 11/23: WORK ON FINAL PROJECTS: System Prototyping
 ## SESSION 13: W 11/30: WORK ON FINAL PROJECTS: Soldering Demonstration + Lo-fi Fabrication
