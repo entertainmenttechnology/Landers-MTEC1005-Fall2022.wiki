@@ -1,0 +1,3 @@
+## Lab Notes
+[Session 01 (08/31/2022)](https://drive.google.com/file/d/1JTSYvaM9mNn9BXs1tFsfAZ_vE9kcBJz1/view?usp=sharing)   
+[Session 02 (09/07/2022)](https://drive.google.com/file/d/1XzUpdZMBaah8eJHPEsqX6wsgRYkmjums/view?usp=sharing)  
