@@ -2,3 +2,4 @@
 [Session 01 (08/31/2022)](https://drive.google.com/file/d/1JTSYvaM9mNn9BXs1tFsfAZ_vE9kcBJz1/view?usp=sharing)   
 [Session 02 (09/07/2022)](https://drive.google.com/file/d/1XzUpdZMBaah8eJHPEsqX6wsgRYkmjums/view?usp=sharing)  
 [Session 04 (09/21/2022)](https://drive.google.com/file/d/1N-5kfGLcDjxksMyOcRFOOImSyAsvJ1dz/view?usp=sharing)
+[Session 05 (09/28/2022)](https://drive.google.com/file/d/1Si6B6ePm-bfg1X9BAZZPhhrI-V8XGUt-/view?usp=sharing)
