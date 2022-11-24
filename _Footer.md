@@ -8,4 +8,5 @@
 [Session 08 (10/26/2022)](https://drive.google.com/file/d/1BXCh2rcs6SW6qgeb5MOPPpOsS8oO9dSa/view?usp=share_link)  
 [Session 09 (11/02/2022)](https://drive.google.com/file/d/1wq6RF1Hu2T9AKR_BqOWwLu88zHihwK8u/view?usp=share_link)  
 [Session 10 (11/09/2022)](https://drive.google.com/file/d/1qZA2pO2u2v-veldhMyqbp3Whda5XtTZx/view?usp=share_link)  
-[Session 11 (11/16/2022)](https://drive.google.com/file/d/1KN82SdoaRrkleGd8xdG20GfJX7WgpEin/view?usp=share_link)  
+[Session 11 (11/16/2022)](https://drive.google.com/file/d/1KN82SdoaRrkleGd8xdG20GfJX7WgpEin/view?usp=share_link)
+[Session 12 (11/23/2022)](https://drive.google.com/file/d/1p8bu9h8G9tH8RQgZPWtbiLxhlk5vsqNj/view?usp=share_link)    
